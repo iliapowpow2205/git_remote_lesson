@@ -7,5 +7,5 @@ void printHello()
 
 void printGoodbye()
 {
-    std::cout << "Goodbye, Git" << std:endl;
+    std::cout << "Goodbye, Git" << std::endl;
 }
