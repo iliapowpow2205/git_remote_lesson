@@ -5,9 +5,9 @@ void printHello()
     std::cout << "Hello, Git" << std::endl;
 }
 
-void work()
+void work(double t)
 {
-    std::cout << "Working" << std::endl;
+    std::cout << "Working and working during time" << t << std::endl;
 }
 
 void printGoodbye()
