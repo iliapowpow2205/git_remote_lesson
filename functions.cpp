@@ -7,7 +7,7 @@ void printHello()
 
 void work(double t)
 {
-    std::cout << "Working and working during time" << t << std::endl;
+    std::cout << "Working and working during time" << t + 12 << std::endl;
 }
 
 void printGoodbye()
